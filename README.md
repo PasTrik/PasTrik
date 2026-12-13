@@ -38,11 +38,7 @@ const Email = "contact@illyes.fr"
 <!--START_SECTION:waka-->
 
 ```txt
-Markdown     30 mins               ████████░░░░░░░░░░░░░░░░░   31.94 %
-TypeScript   28 mins               ███████▒░░░░░░░░░░░░░░░░░   29.76 %
-HTML         20 mins               █████▒░░░░░░░░░░░░░░░░░░░   21.56 %
-JSON         7 mins                ██░░░░░░░░░░░░░░░░░░░░░░░   08.39 %
-Git Config   5 mins                █▓░░░░░░░░░░░░░░░░░░░░░░░   06.14 %
+No activity tracked
 ```
 
 <!--END_SECTION:waka-->
